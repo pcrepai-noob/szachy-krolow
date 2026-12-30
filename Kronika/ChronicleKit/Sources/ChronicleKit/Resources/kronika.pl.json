@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl",
+  "revision": 3,
+  "eras": [
+    {
+      "id": "piast",
+      "title": "Piastowie",
+      "blurb": "Od rodziny nad Odrą do uniwersytetu w Krakowie.",
+      "accent": "BF975B"
+    },
+    {
+      "id": "jag",
+      "title": "Jagiellonowie",
+      "blurb": "Dwa brzegi, dwóch dowódców, dwie różne opowieści o zwycięstwie.",
+      "accent": "7BB1AD"
+    },
+    {
+      "id": "rzp",
+      "title": "Rzeczpospolita Obojga Narodów",
+      "blurb": "Król z wyboru i list, który trafił do drukarni.",
+      "accent": "D88D78"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "cedynia-972",
+      "eraID": "piast",
+      "place": "Cedynia",
+      "year": 972,
+      "date": "24 czerwca 972",
+      "ruler": "Mieszko I",
+      "title": "książę",
+      "white": {
+        "id": "cedynia-972.a",
+        "name": "Drużyna Mieszka",
+        "role": "Mieszko I, książę z rodu Piastów."
+      },
+      "black": {
+        "id": "cedynia-972.b",
+        "name": "Wojska Hodona",
+        "role": "Hodon, margrabia Marchii Łużyckiej."
+      },
+      "hook": "Komu Mieszko zawdzięczał zwycięstwo?",
+      "prologue": "Nad dolną Odrą ważą się wpływy Mieszka. Na spotkanie księcia rusza margrabia Hodon. W kronice opisującej starcie szczególne miejsce zajmie człowiek, którego imię rzadko trafia do tytułów rozdziałów.",
+      "epilogue": "W starciu tradycyjnie wiązanym z Cedynią zwyciężyła strona Mieszka. Thietmar wyróżnił Czcibora, brata księcia. A już rok później o sprawach nad Odrą rozmawiano na dworze cesarza.",
+      "refs": [
+        "ced",
+        "dob"
+      ],
+      "cards": [
+        {
+          "id": "dobrawa",
+          "when": "965–966",
+          "title": "Rok między ślubem a chrztem",
+          "kind": "Pytanie o źródła",
+          "triggers": [
+            "king",
+            "bishop"
+          ],
+          "link": "Król i dwór",
+          "body": "Mieszko poślubił czeską księżniczkę Dobrawę w 965 roku. Rok później przyjął chrzest. Dawni kronikarze przypisali Dobrawie wielką rolę w tej decyzji. Ile w niej było osobistej namowy, a ile polityki? Tego z opowieści kronikarzy już nie rozstrzygniemy.",
+          "refs": [
+            "dob"
+          ]
+        },
+        {
+          "id": "czcibor",
+          "when": "972",
+          "title": "Syn opowiada o bitwie ojca",
+          "kind": "Relacja kronikarza",
+          "triggers": [
+            "knight",
+            "queen"
+          ],
+          "link": "Druga postać w cieniu księcia",
+          "body": "Thietmar znał uczestnika starcia nad Odrą. Był nim jego własny ojciec, Zygfryd. W zapisie biskupa na pierwszy plan wysuwa się Czcibor. To rzadka okazja, by w opowieści o władcy zobaczyć także jego brata.",
+          "refs": [
+            "ced"
+          ]
+        },
+        {
+          "id": "zakladnik",
+          "when": "973",
+          "title": "Dziecko gwarancją pokoju",
+          "kind": "Dalsze losy",
+          "triggers": [
+            "pawn",
+            "promotion"
+          ],
+          "link": "Los najmłodszego",
+          "body": "Na zjeździe w Kwedlinburgu cesarz Otton I uznał wpływy Mieszka nad dolną Odrą. Według relacji przytaczanej przez Muzeum Historii Polski książę musiał oddać na dwór cesarski zakładnika. Był nim mały Bolesław, syn Mieszka i Dobrawy.",
+          "refs": [
+            "ced",
+            "dob"
+          ]
+        }
+      ],
+      "reflection": {
+        "question": "Kto spisał historię Czcibora i skąd mógł znać uczestników bitwy?",
+        "answer": "Biskup Thietmar. W starciu uczestniczył jego ojciec Zygfryd. Sam kronikarz opowiadał o wydarzeniu z perspektywy następnego pokolenia.",
+        "refs": [
+          "ced"
+        ]
+      },
+      "nextLine": "Syn Mieszka wraca w opowieści o Niemczy. Ile jeszcze lat dzieli go od korony?",
+      "puzzle": {
+        "name": "Cichy bohater",
+        "cardID": "czcibor",
+        "mateIn": 1,
+        "fen": "6rk/6pp/8/4N3/8/8/5PPP/6K1 w - - 0 1",
+        "lines": [
+          [
+            "e5f7"
+          ]
+        ],
+        "hint": "W rogu robi się tłoczno. Która figura potrafi przeskoczyć nad obroną?",
+        "why": "Skoczek na f7 atakuje h8. Własna wieża i dwa piony zamknęły królowi wszystkie pola ucieczki. To mat zduszony."
+      },
+      "themes3D": ["cedynia-972"]
+    },
+    {
+      "id": "niemcza-1017",
+      "eraID": "piast",
+      "place": "Niemcza",
+      "year": 1017,
+      "date": "1017",
+      "ruler": "Bolesław I Chrobry",
+      "title": "książę",
+      "white": {
+        "id": "niemcza-1017.a",
+        "name": "Obrońcy Niemczy",
+        "role": "Gród w państwie Bolesława Chrobrego. Książę jest patronem rozdziału."
+      },
+      "black": {
+        "id": "niemcza-1017.b",
+        "name": "Wojska Henryka II",
+        "role": "Henryk II, cesarz. W jego armii są też oddziały czeskie i wieleckie."
+      },
+      "hook": "Dlaczego Chrobry jest tu księciem?",
+      "prologue": "Rok 1017. Cesarz Henryk II zmienia drogę pod Głogowem i kieruje się ku Niemczy. W grodzie zaczynają się trzy długie tygodnie. W grze figurą Bolesława jest król. Do koronacji jeszcze daleko.",
+      "epilogue": "Niemcza przetrwała oblężenie. W 1018 roku pokój w Budziszynie zakończył wojnę Chrobrego z Henrykiem II. Bolesław został pierwszym koronowanym królem Polski w 1025 roku, osiem lat po obronie grodu.",
+      "refs": [
+        "nie",
+        "bud",
+        "kor",
+        "nie17"
+      ],
+      "cards": [
+        {
+          "id": "diadem",
+          "when": "1000",
+          "title": "Gest cesarza",
+          "kind": "Tradycja",
+          "triggers": [
+            "bishop",
+            "queen"
+          ],
+          "link": "Znaczenie ceremonii",
+          "body": "Do Gniezna przybył cesarz Otton III. Według tradycji położył własny diadem na głowie Bolesława. Spróbuj teraz policzyć lata do koronacji Chrobrego. Te dwie chwile dzieliło ćwierć wieku.",
+          "refs": [
+            "kor"
+          ]
+        },
+        {
+          "id": "grod",
+          "when": "1017–1018",
+          "title": "Trzy tygodnie za wałem",
+          "kind": "Miejsce",
+          "triggers": [
+            "rook",
+            "castle"
+          ],
+          "link": "Bezpieczeństwo za wałem",
+          "body": "Po zmianie drogi pod Głogowem armia Henryka II stanęła pod Niemczą. Do cesarza dołączyli też Czesi i Wieleci. Po trzech tygodniach gród wciąż się bronił. Rok później Bolesław zachował na mocy pokoju Milsko i Łużyce.",
+          "refs": [
+            "nie",
+            "bud",
+            "nie17"
+          ]
+        },
+        {
+          "id": "korona",
+          "when": "1025",
+          "title": "Dzień z pytajnikiem",
+          "kind": "Pytanie o źródła",
+          "triggers": [
+            "king",
+            "promotion"
+          ],
+          "link": "Chwila zmiany godności",
+          "body": "Rok koronacji Chrobrego znamy. Z dniem i miejscem jest trudniej. W zachowanych przekazach brakuje obu szczegółów. Dlatego nawet jeśli spotkasz dokładną datę dzienną, warto sprawdzić, na jakich poszlakach ją oparto.",
+          "refs": [
+            "kor"
+          ]
+        }
+      ],
+      "reflection": {
+        "question": "Co wydarzyło się wcześniej, pokój w Budziszynie czy koronacja Chrobrego?",
+        "answer": "Najpierw był pokój w 1018 roku. Chrobry czekał jeszcze siedem lat na koronację. Na szachownicy przez cały ten czas nazywalibyśmy jego figurę królem.",
+        "refs": [
+          "bud",
+          "kor"
+        ]
+      },
+      "nextLine": "Miną ponad trzy stulecia. W Krakowie kolejny Piast zmierzy się z pytaniem, co zostanie po nim na dłużej.",
+      "puzzle": {
+        "name": "Za własnym murem",
+        "cardID": "grod",
+        "mateIn": 1,
+        "fen": "3r2k1/5ppp/8/8/8/8/5PPP/6K1 b - - 0 1",
+        "lines": [
+          [
+            "d8d1"
+          ]
+        ],
+        "hint": "Trzy piony osłaniają białego króla. Sprawdź, co odbierają mu na pierwszej linii.",
+        "why": "Czarna wieża wchodzi na d1. Białe piony zajmują wszystkie trzy pola, na które ich król mógłby zejść z pierwszej linii."
+      },
+      "themes3D": ["niemcza-1017"]
+    },
+    {
+      "id": "krakow-1345",
+      "eraID": "piast",
+      "place": "Kraków",
+      "year": 1345,
+      "date": "1345",
+      "ruler": "Kazimierz III Wielki",
+      "title": "król Polski",
+      "white": {
+        "id": "krakow-1345.a",
+        "name": "Królestwo Polskie",
+        "role": "Kazimierz III Wielki, król Polski."
+      },
+      "black": {
+        "id": "krakow-1345.b",
+        "name": "Królestwo Czech",
+        "role": "Jan Luksemburski, król Czech."
+      },
+      "hook": "Co zostało po Kazimierzu w Krakowie?",
+      "prologue": "Spór toczy się o Śląsk, lecz wojska króla Czech podchodzą pod Kraków. Tutaj, w tym samym mieście, Kazimierz za dziewiętnaście lat podpisze dokument, z którego skorzystają pokolenia studentów.",
+      "epilogue": "Jan Luksemburski nie zdobył Krakowa. W 1348 roku pokój w Namysłowie pozostawił Czechom przewagę na Śląsku. W 1364 roku Kazimierz ufundował w Krakowie uczelnię. O jej odnowienie zadbali później Jadwiga i Jagiełło.",
+      "refs": [
+        "kra",
+        "uj"
+      ],
+      "cards": [
+        {
+          "id": "kalisz",
+          "when": "1343",
+          "title": "Dwa lata wcześniej w Kaliszu",
+          "kind": "Dyplomacja",
+          "triggers": [
+            "bishop",
+            "queen"
+          ],
+          "link": "Cena porozumienia",
+          "body": "Zanim doszło do wojny z Czechami, Kazimierz porozumiał się z zakonem krzyżackim. Do Polski wróciły Kujawy i ziemia dobrzyńska. Pomorze Gdańskie zostało przy zakonie. Zapamiętaj ziemię dobrzyńską. Wróci na karty kroniki po Grunwaldzie.",
+          "refs": [
+            "kal",
+            "tor"
+          ]
+        },
+        {
+          "id": "slask",
+          "when": "1345–1348",
+          "title": "Od Świdnicy do Krakowa",
+          "kind": "Miejsce",
+          "triggers": [
+            "rook",
+            "castle"
+          ],
+          "link": "Granice obrony miasta",
+          "body": "Jan Luksemburski próbował zdobyć Świdnicę. Gdy próba się nie powiodła, jego wojska skierowały się ku Krakowowi. Miasto się obroniło. Kazimierzowi wciąż jednak brakowało sił, aby przejąć Śląsk.",
+          "refs": [
+            "kra"
+          ]
+        },
+        {
+          "id": "studium",
+          "when": "1364",
+          "title": "Po co królowi tylu prawników?",
+          "kind": "Życie miasta",
+          "triggers": [
+            "pawn",
+            "king",
+            "promotion"
+          ],
+          "link": "Co po sobie zostawi władca",
+          "body": "Dnia 12 maja Kazimierz wystawił dokument fundacyjny krakowskiego Studium Generale. Można było studiować sztuki wyzwolone, medycynę i prawo. Najwięcej katedr otrzymali prawnicy. Wyobraź sobie kolejny spór o granice i ludzi, którzy będą musieli przeczytać wszystkie dawne umowy.",
+          "refs": [
+            "uj"
+          ]
+        }
+      ],
+      "reflection": {
+        "question": "Czy na pierwszej krakowskiej uczelni można było studiować teologię?",
+        "answer": "Początkowo działały trzy wydziały. Na czwarty, teologiczny, zgodę dał papież w 1397 roku. Trzy lata później Jagiełło odnowił działalność całej uczelni.",
+        "refs": [
+          "uj"
+        ]
+      },
+      "nextLine": "W następnym rozdziale poznasz tego samego Jagiełłę nad Wisłą. Najpierw poznaj historię jego dokumentu z 1400 roku.",
+      "puzzle": {
+        "name": "Król ustępuje miejsca",
+        "cardID": "studium",
+        "mateIn": 2,
+        "fen": "8/8/5q2/7r/7k/1P6/2R5/7K b - - 0 1",
+        "lines": [
+          [
+            "f6f1",
+            "h1h2",
+            "h4g4"
+          ]
+        ],
+        "hint": "Najpierw szach królową. Potem przyjrzyj się linii h i temu, kto stoi przed czarną wieżą.",
+        "why": "Po szachu królową na f1 biały król musi przejść na h2. Czarny król odchodzi na g4, odsłania linię wieży i pilnuje pól ucieczki. To mat z odsłony."
+      },
+      "themes3D": ["krakow-1345"]
+    },
+    {
+      "id": "grunwald-1410",
+      "eraID": "jag",
+      "place": "Grunwald",
+      "year": 1410,
+      "date": "15 lipca 1410",
+      "ruler": "Władysław II Jagiełło",
+      "title": "król Polski",
+      "white": {
+        "id": "grunwald-1410.a",
+        "name": "Siły polsko-litewskie",
+        "role": "Jagiełło współdziała z wielkim księciem litewskim Witoldem. Pod wielką chorągwią krakowską walczy Zawisza Czarny, który służył również jako poseł."
+      },
+      "black": {
+        "id": "grunwald-1410.b",
+        "name": "Zakon krzyżacki",
+        "role": "Ulrich von Jungingen, wielki mistrz zakonu krzyżackiego."
+      },
+      "hook": "Co most na Wiśle ma wspólnego z Grunwaldem?",
+      "prologue": "Kiedy wojska Jagiełły docierają do Wisły, do Grunwaldu jeszcze daleko. Na drugim brzegu mają połączyć się z siłami Witolda. Zanim spojrzysz na pole bitwy, zatrzymaj się na chwilę nad rzeką.",
+      "epilogue": "Most w Czerwińsku pozwolił połączyć siły polskie i litewskie. Pod Grunwaldem zwyciężyli sprzymierzeni. Potem zdobyli miasto Malbork, lecz zamek pozostał w rękach zakonu. We wrześniu sprzymierzeni odstąpili od oblężenia.",
+      "refs": [
+        "jag",
+        "gru",
+        "zaw",
+        "mal"
+      ],
+      "cards": [
+        {
+          "id": "odnowa",
+          "when": "1400",
+          "title": "Drugi początek uczelni",
+          "kind": "Dokument",
+          "triggers": [
+            "king",
+            "bishop"
+          ],
+          "link": "Władca poza polem bitwy",
+          "body": "Zanim Jagiełło znalazł się pod Grunwaldem, razem z Jadwigą zabiegał o odnowę uczelni założonej przez Kazimierza. Królewski dokument z 26 lipca 1400 roku przywrócił jej działalność. Kraków miał już cztery wydziały.",
+          "refs": [
+            "uj"
+          ]
+        },
+        {
+          "id": "most",
+          "when": "1410",
+          "title": "Łyżwy w środku lata",
+          "kind": "Miejsce",
+          "triggers": [
+            "castle",
+            "rook",
+            "knight"
+          ],
+          "link": "Droga do połączenia sił",
+          "body": "Co mają wspólnego łyżwy z przeprawą przez Wisłę w środku lata? Tak nazywano płaskodenne łodzie. Pod Czerwińskiem na połączonych łodziach oparto most. Dzięki niemu wojska Jagiełły mogły przeprawić się przez rzekę i połączyć z siłami Witolda.",
+          "refs": [
+            "jag",
+            "most"
+          ]
+        },
+        {
+          "id": "malbork",
+          "when": "1410–1411",
+          "title": "Miasto i zamek",
+          "kind": "Dalsze losy",
+          "triggers": [
+            "capture",
+            "check",
+            "queen"
+          ],
+          "link": "Co zostało po zwycięstwie",
+          "body": "Zanim sprzymierzeni dotarli do Malborka, Henryk von Plauen zdążył przygotować obronę. Mimo zajęcia miasta zamek wytrzymał oblężenie. W lutym 1411 roku pierwszy pokój toruński zwrócił Polsce ziemię dobrzyńską. Pomorze Gdańskie zostało przy zakonie.",
+          "refs": [
+            "mal",
+            "tor"
+          ]
+        }
+      ],
+      "reflection": {
+        "question": "Czy można było jednocześnie zdobyć Malbork i go nie zdobyć?",
+        "answer": "Tak, gdy przez Malbork rozumiemy dwa różne miejsca. W 1410 roku sprzymierzeni opanowali miasto. Do zamku, siedziby wielkich mistrzów, nie weszli jako zdobywcy.",
+        "refs": [
+          "mal"
+        ]
+      },
+      "nextLine": "Ponad sto lat później przed kolejną bitwą trzeba będzie przekroczyć inną rzekę. Tym razem Dniepr.",
+      "puzzle": {
+        "name": "Przeprawa skoczka",
+        "cardID": "most",
+        "mateIn": 3,
+        "fen": "3k4/2R5/p2B1p2/3N4/8/1K6/8/8 w - - 0 1",
+        "lines": [
+          [
+            "d5f4",
+            "d8e8",
+            "f4e6",
+            "f6f5",
+            "c7e7"
+          ],
+          [
+            "d5f4",
+            "d8e8",
+            "f4e6",
+            "a6a5",
+            "c7e7"
+          ],
+          [
+            "d5f4",
+            "f6f5",
+            "f4e6",
+            "d8e8",
+            "c7e7"
+          ],
+          [
+            "d5f4",
+            "a6a5",
+            "f4e6",
+            "d8e8",
+            "c7e7"
+          ]
+        ],
+        "hint": "Zostaw wieżę na siódmej linii. Znajdź dla skoczka dwuetapową drogę na e6.",
+        "why": "Skoczek idzie przez f4 na e6. Razem z gońcem zamyka królowi pola ucieczki. Wieża czeka na c7 do ostatniej chwili. Wszystkie cztery warianty kończą się matem na e7."
+      },
+      "themes3D": [
+        "grunwald-choragwie",
+        "grunwald-swit",
+        "grunwald-burza"
+      ]
+    },
+    {
+      "id": "orsza-1514",
+      "eraID": "jag",
+      "place": "Orsza",
+      "year": 1514,
+      "date": "8 września 1514",
+      "ruler": "Zygmunt I Stary",
+      "title": "król Polski i wielki książę litewski",
+      "white": {
+        "id": "orsza-1514.a",
+        "name": "Siły litewsko-polskie",
+        "role": "Zygmunt I jest władcą. Pod Orszą dowodzi hetman wielki litewski Konstanty Ostrogski."
+      },
+      "black": {
+        "id": "orsza-1514.b",
+        "name": "Wielkie Księstwo Moskiewskie",
+        "role": "Wasyl III jest władcą. Wojskami moskiewskimi dowodzi Iwan Czeladnin."
+      },
+      "hook": "Dlaczego na jednym obrazie widać kilku Ostrogskich?",
+      "prologue": "Odsiecz przybywa za późno. Smoleńsk już się poddał. Nad Dnieprem hetman Konstanty Ostrogski musi podjąć kolejną decyzję. Później malarz zamknie w jednym obrazie kilka chwil z tego dnia.",
+      "epilogue": "Wojska litewsko-polskie pod wodzą Ostrogskiego zwyciężyły pod Orszą. Smoleńsk pozostał w rękach Moskwy. Na obrazie upamiętniającym bitwę ten sam dowódca pojawia się kilka razy, bo artysta połączył różne momenty w jednej scenie.",
+      "refs": [
+        "ors",
+        "dnp",
+        "obr"
+      ],
+      "cards": [
+        {
+          "id": "dniepr",
+          "when": "1514",
+          "title": "Pomiędzy brzegami",
+          "kind": "Miejsce",
+          "triggers": [
+            "rook",
+            "knight",
+            "castle"
+          ],
+          "link": "Droga na drugi brzeg",
+          "body": "Smoleńsk przetrwał dwa oblężenia w 1513 roku, lecz w następnym roku skapitulował. Kiedy wojska hetmana dotarły pod Orszę, oddzielał je od przeciwnika Dniepr. Na drugi brzeg przeprawiły się nocą.",
+          "refs": [
+            "ors",
+            "dnp"
+          ]
+        },
+        {
+          "id": "obraz",
+          "when": "Po bitwie",
+          "title": "Jeden człowiek w kilku miejscach",
+          "kind": "Jak czytać obraz",
+          "triggers": [
+            "queen",
+            "promotion"
+          ],
+          "link": "Jedna postać, kilka chwil",
+          "body": "Spójrz kiedyś na obraz „Bitwa pod Orszą” i spróbuj odnaleźć hetmana. Kilka sylwetek Ostrogskiego pokazuje upływ czasu. W jednym kadrze mieszczą się przeprawa przez Dniepr, ustawianie oddziałów i samo starcie. Taką opowieść nazywa się narracją symultaniczną.",
+          "refs": [
+            "obr"
+          ]
+        },
+        {
+          "id": "hold",
+          "when": "1525",
+          "title": "Co robił Albrecht w Krakowie?",
+          "kind": "Dyplomacja",
+          "triggers": [
+            "king",
+            "bishop"
+          ],
+          "link": "Gest wobec króla",
+          "body": "Za tego samego króla toczył się osobny spór z zakonem krzyżackim. Dnia 8 kwietnia zawarto porozumienie. Dwa dni później na rynku w Krakowie Albrecht Hohenzollern złożył hołd Zygmuntowi. Ziemiami przekształconymi w świeckie księstwo miał teraz rządzić jako lennik króla.",
+          "refs": [
+            "akt",
+            "hol"
+          ]
+        }
+      ],
+      "reflection": {
+        "question": "Kto dowodził nad Dnieprem i dlaczego ten rozdział nosi imię Zygmunta?",
+        "answer": "Rozdział pokazuje czas panowania Zygmunta I. Siłami litewsko-polskimi pod Orszą dowodził Konstanty Ostrogski. Na obrazie warto więc szukać właśnie hetmana.",
+        "refs": [
+          "ors",
+          "dnp",
+          "obr"
+        ]
+      },
+      "nextLine": "Pod Orszą opowieść rozpisano na obrazie. Spod Wiednia powędruje do ludzi w liście.",
+      "puzzle": {
+        "name": "Nowa postać",
+        "cardID": "obraz",
+        "mateIn": 2,
+        "fen": "3k4/4p1P1/3p2K1/7R/8/2R5/8/8 w - - 0 1",
+        "lines": [
+          [
+            "g7g8q",
+            "d8d7",
+            "g8c8"
+          ]
+        ],
+        "hint": "Pion jest o krok od przemiany. Wybierz figurę, która po szachu przejdzie wzdłuż ostatniego szeregu i zaatakuje po przekątnej.",
+        "why": "Po promocji piona na królową czarny król ma tylko d7. Nowa królowa dociera na c8 i szachuje po przekątnej. Wieża z c3 chroni ją przed zbiciem."
+      },
+      "themes3D": ["orsza-1514"]
+    },
+    {
+      "id": "wieden-1683",
+      "eraID": "rzp",
+      "place": "Wiedeń",
+      "year": 1683,
+      "date": "12 września 1683",
+      "ruler": "Jan III Sobieski",
+      "title": "król Polski i wielki książę litewski",
+      "white": {
+        "id": "wieden-1683.a",
+        "name": "Sprzymierzeni pod Wiedniem",
+        "role": "Jan III Sobieski stoi na czele sprzymierzonych. Wśród dowódców są też Karol Lotaryński i Stanisław Jabłonowski."
+      },
+      "black": {
+        "id": "wieden-1683.b",
+        "name": "Imperium Osmańskie",
+        "role": "Kara Mustafa, wielki wezyr Imperium Osmańskiego."
+      },
+      "hook": "Jak list do żony trafił do drukarni?",
+      "prologue": "Wiedeń od dwóch miesięcy żyje w oblężeniu. Nadciągają sprzymierzeni pod wodzą Jana III. Nocą po bitwie król napisze do żony, Marysieńki. Z czasem jego słowa przeczyta znacznie więcej osób.",
+      "epilogue": "12 września sprzymierzeni pokonali armię osmańską i uwolnili Wiedeń od oblężenia. Nocą Jan III napisał do Marii Kazimiery. List ukazał się drukiem, a kiedy król zobaczył, które szczegóły trafiły do czytelników, miał o to pretensje.",
+      "refs": [
+        "wie",
+        "ods",
+        "pas",
+        "lis"
+      ],
+      "cards": [
+        {
+          "id": "elekcja",
+          "when": "1673–1674",
+          "title": "Najpierw hetman",
+          "kind": "Zmiana roli",
+          "triggers": [
+            "king",
+            "promotion",
+            "queen"
+          ],
+          "link": "Hetman i król",
+          "body": "Pod Chocimiem w 1673 roku Jan Sobieski zwyciężył jako hetman wielki koronny. Zaledwie dzień wcześniej zmarł król Michał Korybut Wiśniowiecki. W maju następnego roku nowym władcą Rzeczypospolitej ogłoszono właśnie Sobieskiego.",
+          "refs": [
+            "ele",
+            "el2"
+          ]
+        },
+        {
+          "id": "sojusz",
+          "when": "12 września 1683",
+          "title": "Dawny rywal u boku króla",
+          "kind": "Ludzie",
+          "triggers": [
+            "knight",
+            "rook",
+            "castle"
+          ],
+          "link": "Wspólny wysiłek",
+          "body": "Dziewięć lat przed odsieczą Karol Lotaryński był jednym z kandydatów do polskiego tronu. Królem wybrano Sobieskiego. Pod Wiedniem obaj znaleźli się po tej samej stronie. Obok wojsk polskich szły oddziały austriackie i kontyngenty książąt niemieckich.",
+          "refs": [
+            "wie",
+            "ods",
+            "ele"
+          ]
+        },
+        {
+          "id": "list",
+          "when": "13 września 1683",
+          "title": "Czego król nie chciał w druku",
+          "kind": "List",
+          "triggers": [
+            "pawn",
+            "bishop",
+            "capture"
+          ],
+          "link": "Co trafi do zapisu",
+          "body": "Z obozu pod Wiedniem król napisał do Marii Kazimiery. Kiedy treść listu zaczęła krążyć w druku, wyszło na jaw, że autor chciał zachować dla siebie część szczegółów o zdobyczach. Wiemy o tym dzięki kolejnemu listowi do żony, napisanemu w październiku.",
+          "refs": [
+            "lis"
+          ]
+        }
+      ],
+      "reflection": {
+        "question": "Skąd wiadomo, że król miał zastrzeżenia do drukowanej wersji listu?",
+        "answer": "Z jego późniejszej korespondencji z Marią Kazimierą. Jeden list opowiada o zwycięstwie. Kolejny pozwala sprawdzić, co jego autor chciał zachować w tajemnicy.",
+        "refs": [
+          "lis"
+        ]
+      },
+      "nextLine": "Wróć do Cedyni. Tam o bitwie opowiadał syn jej uczestnika. Tutaj czytasz historię napisaną przez samego dowódcę.",
+      "puzzle": {
+        "name": "Dwa zakończenia listu",
+        "cardID": "list",
+        "mateIn": 3,
+        "fen": "k7/3p4/8/2R3r1/2K5/2Q5/8/8 w - - 0 1",
+        "lines": [
+          [
+            "c3a5",
+            "a8b8",
+            "a5b6",
+            "b8a8",
+            "c5c8"
+          ],
+          [
+            "c3a5",
+            "a8b7",
+            "c5c7",
+            "b7b8",
+            "a5a7"
+          ]
+        ],
+        "hint": "Zacznij szachem po linii a. Przygotuj różne odpowiedzi na odejścia króla na b7 i b8.",
+        "why": "Po odejściu na b8 prowadzi dalej królowa, a matuje wieża. Po odejściu na b7 role się odwracają. W obu wariantach każda z dwóch figur jest niezbędna."
+      },
+      "themes3D": ["wieden-1683"]
+    }
+  ],
+  "paths": [
+    {
+      "id": "crown",
+      "title": "Kiedy władca zostaje królem?",
+      "lead": "Syn Mieszka, gest cesarza i elekcja Sobieskiego. Przy każdej postaci sprawdź, jaki tytuł nosiła w danej chwili.",
+      "cards": [
+        "zakladnik",
+        "diadem",
+        "korona",
+        "elekcja"
+      ]
+    },
+    {
+      "id": "school",
+      "title": "Uczelnia dłuższa niż dynastia",
+      "lead": "Dwie daty na jednej osi. Kto dał początek uczelni, a kto pomógł ją odnowić?",
+      "cards": [
+        "studium",
+        "odnowa"
+      ]
+    },
+    {
+      "id": "treaty",
+      "title": "Co zapisano po bitwie?",
+      "lead": "Kalisz, Toruń i Kraków. Trzy porozumienia z zakonem na przestrzeni prawie dwóch wieków. Ostatnie dotyczy osobnego konfliktu z czasów Zygmunta.",
+      "cards": [
+        "kalisz",
+        "malbork",
+        "hold"
+      ]
+    },
+    {
+      "id": "voices",
+      "title": "Kto opowiada historię?",
+      "lead": "Syn uczestnika bitwy, malarz i król piszący do żony. Jak zmienia się historia, gdy zmienia się jej autor?",
+      "cards": [
+        "czcibor",
+        "obraz",
+        "list"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ced",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Bitwa pod Cedynią",
+      "scope": "Hodon, Odra, Czcibor w relacji Thietmara i zjazd w 973 r.",
+      "url": "https://muzhp.pl/kalendarium/bitwa-pod-cedynia"
+    },
+    {
+      "id": "dob",
+      "publisher": "Zintegrowana Platforma Edukacyjna",
+      "title": "Mieszko I. Król pogan, książę chrześcijan",
+      "scope": "Dobrawa, syn Bolesław i niepewność wokół okoliczności chrztu.",
+      "url": "https://zpe.gov.pl/a/mieszko-i---krol-pogan-ksiaze-chrzescijan/DyfpGkYdp?contrast=3"
+    },
+    {
+      "id": "nie",
+      "publisher": "Muzeum Wojska Polskiego",
+      "title": "Przybycie wojsk cesarskich pod Głogów",
+      "scope": "Bolesław jako książę, skład sił cesarskich i trzy tygodnie pod Niemczą.",
+      "url": "https://muzeumwp.pl/timeline/przybycie-wojsk-cesarskich-pod-glogow/"
+    },
+    {
+      "id": "kor",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Koronacja Bolesława Chrobrego",
+      "scope": "Tradycja o diademie i granice wiedzy o dacie koronacji.",
+      "url": "https://muzhp.pl/kalendarium/koronacja-boleslawa-chrobrego"
+    },
+    {
+      "id": "bud",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Bolesław Chrobry miał niebywały zmysł polityczny",
+      "scope": "Pokój w Budziszynie w 1018 roku i jego następstwa.",
+      "url": "https://muzhp.pl/wiedza-on-line/boleslaw-chrobry-mial-niebywaly-zmysl-polityczny"
+    },
+    {
+      "id": "kra",
+      "publisher": "Zintegrowana Platforma Edukacyjna",
+      "title": "Trudne dziedzictwo. Polityka zagraniczna Kazimierza Wielkiego",
+      "scope": "Świdnica, Kraków i pokój w Namysłowie.",
+      "url": "https://zpe.gov.pl/a/przeczytaj/DYY1OHGw4"
+    },
+    {
+      "id": "kal",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Pokój kaliski",
+      "scope": "Podział ziem po porozumieniu z zakonem.",
+      "url": "https://muzhp.pl/kalendarium/pokoj-kaliski"
+    },
+    {
+      "id": "uj",
+      "publisher": "Uniwersytet Jagielloński",
+      "title": "Historia Uniwersytetu Jagiellońskiego",
+      "scope": "Fundacja i dziedziny studiów, rola Jadwigi i Jagiełły, odnowienie uczelni.",
+      "url": "https://konkurs.uj.edu.pl/historia-uniwersytetu"
+    },
+    {
+      "id": "jag",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Władysław II Jagiełło, król Polski w latach 1386–1434",
+      "scope": "Sojusz z Witoldem, most w Czerwińsku, rola władcy.",
+      "url": "https://muzhp.pl/wiedza-on-line/wladyslaw-ii-jagiello-krol-polski-w-latach-1386-1434"
+    },
+    {
+      "id": "gru",
+      "publisher": "Muzeum Wojska Polskiego",
+      "title": "Bitwa pod Grunwaldem",
+      "scope": "Data, strony i dowódcy.",
+      "url": "https://muzeumwp.pl/timeline/bitwa-pod-grunwaldem/"
+    },
+    {
+      "id": "mal",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Zakończyło się oblężenie Malborka",
+      "scope": "Losy oblężenia po Grunwaldzie.",
+      "url": "https://muzhp.pl/kalendarium/zakonczylo-sie-oblezenie-malborka"
+    },
+    {
+      "id": "tor",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Pierwszy pokój toruński",
+      "scope": "Warunki terytorialne pierwszego pokoju i czasowy charakter ustaleń.",
+      "url": "https://muzhp.pl/kalendarium/i-pokoj-torunski"
+    },
+    {
+      "id": "zaw",
+      "publisher": "Muzeum Wojska Polskiego",
+      "title": "Śmierć Zawiszy Czarnego",
+      "scope": "Udział w bitwie i poselstwach.",
+      "url": "https://muzeumwp.pl/timeline/smierc-zawiszy-czarnego/"
+    },
+    {
+      "id": "ors",
+      "publisher": "Muzeum Wojska Polskiego",
+      "title": "Bitwa pod Orszą",
+      "scope": "Daty i dowódcy, Zygmunt I, Wasyl III, Iwan Czeladnin, Smoleńsk.",
+      "url": "https://muzeumwp.pl/timeline/bitwa-pod-orsza/"
+    },
+    {
+      "id": "dnp",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Bitwa pod Orszą",
+      "scope": "Ostrogski, nocna przeprawa i los miasta.",
+      "url": "https://muzhp.pl/kalendarium/bitwa-pod-orsza"
+    },
+    {
+      "id": "obr",
+      "publisher": "Historia. Poszukaj",
+      "title": "Od Legnicy do Monte Cassino. Bitwy Polaków w obrazach zapisane, s. 2 (PDF)",
+      "scope": "Technika narracji symultanicznej w obrazie bitwy.",
+      "url": "https://www.historiaposzukaj.pl/assets/media/Sciezki_historyczne/MM_malarstwo_batalistyczne_sciezka.pdf#page=2"
+    },
+    {
+      "id": "akt",
+      "publisher": "Archiwum Główne Akt Dawnych",
+      "title": "1525. Dokumenty traktatu krakowskiego",
+      "scope": "Porozumienie z 8 kwietnia i związek z hołdem.",
+      "url": "https://agad.gov.pl/1525NM/index.html"
+    },
+    {
+      "id": "hol",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Hołd pruski",
+      "scope": "Krakowski rynek, Albrecht i król Zygmunt.",
+      "url": "https://muzhp.pl/kalendarium/hold-pruski"
+    },
+    {
+      "id": "ele",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Jan Sobieski zostaje wybrany na króla",
+      "scope": "Chocim, elekcja Sobieskiego i kandydatura Karola Lotaryńskiego.",
+      "url": "https://muzhp.pl/kalendarium/jan-sobieski-zostaje-wybrany-na-krola"
+    },
+    {
+      "id": "wie",
+      "publisher": "Muzeum Pałacu Króla Jana III w Wilanowie",
+      "title": "Bitwa pod Wiedniem",
+      "scope": "Dowodzenie sprzymierzonymi i udział poszczególnych kontyngentów.",
+      "url": "https://wilanow-palac.pl/sobiesciana/slynna-wiktoria-wiedenska-sobiesciana"
+    },
+    {
+      "id": "ods",
+      "publisher": "Muzeum Historii Polski",
+      "title": "Odsiecz wiedeńska",
+      "scope": "Skład sprzymierzonych i polityczne tło odsieczy.",
+      "url": "https://muzhp.pl/kalendarium/odsiecz-wiedenska"
+    },
+    {
+      "id": "lis",
+      "publisher": "Muzeum Pałacu Króla Jana III w Wilanowie",
+      "title": "List Jana III do Marii Kazimiery pisany w nocy 13 września 1683 roku",
+      "scope": "Adresatka, wersje drukowane i późniejsza reakcja autora.",
+      "url": "https://wilanow-palac.pl/pasaz-wiedzy/wydarzenia-zwiazane-z-janem-iii-w-polskich-i-obcych-relacjach-prasowych-ist-jana-iii-do-krolowej-marii-kazimiery-pisany-w-namiotach-wezyrskich-13-septembra-1683-w-nocy"
+    },
+    {
+      "id": "most",
+      "title": "Puszcza Kampinoska, nr 2/2010, fragment o moście łyżwowym (PDF)",
+      "publisher": "Kampinoski Park Narodowy",
+      "url": "https://kampn.gov.pl/pliki-do-pobrania/otworz/03607dd0-7a9c-4f42-862f-8b02b9e32cae.pdf#page=14",
+      "scope": "Łyżwy jako łodzie podtrzymujące most w Czerwińsku."
+    },
+    {
+      "id": "pas",
+      "title": "Odsiecz wiedeńska 1683 roku w relacjach gdańskich",
+      "publisher": "Muzeum Pałacu Króla Jana III w Wilanowie",
+      "url": "https://wilanow-palac.pl/pasaz-wiedzy/odsiecz-wiedenska-w-relacjach-gdanskich",
+      "scope": "Kara Mustafa i jego tytuł."
+    },
+    {
+      "id": "nie17",
+      "title": "Jan Szymczak, Acta Archaeologica Lodziensia 47, s. 37–43 (PDF, po angielsku)",
+      "publisher": "Acta Archaeologica Lodziensia · BazHum",
+      "scope": "Datowanie oblężenia Niemczy na rok 1017.",
+      "url": "https://bazhum.muzhp.pl/media/texts/acta-archaeologica-lodziensia/2001-numer-47/acta_archaeologica_lodziensia-r2001-t-n47-s37-43.pdf#page=2"
+    },
+    {
+      "id": "el2",
+      "title": "Działalność parlamentarna Jana Sobieskiego w latach 1666–1674",
+      "publisher": "Muzeum Pałacu Króla Jana III w Wilanowie",
+      "scope": "Wybór Jana Sobieskiego na króla w maju 1674 roku.",
+      "url": "https://wilanow-palac.pl/pasaz-wiedzy/dzialalnosc-parlamentarna-jana-sobieskiego-w-latach-1666-1674"
+    }
+  ]
+}

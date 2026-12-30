@@ -1,0 +1,102 @@
+name: SzachyKrolow
+options:
+  developmentLanguage: pl
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+packages:
+  ChronicleKit:
+    path: Kronika/ChronicleKit
+  ChessCore:
+    path: Packages/ChessCore
+  StockfishKit:
+    path: Packages/StockfishKit
+  GameFlow:
+    path: Packages/GameFlow
+targets:
+  SzachyKrolow:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: Kronika/AppleUI
+      - path: App
+        excludes:
+          - Info.plist
+          - Audio/BoardAudio.swift
+      - path: App/Audio/BoardAudio.swift
+      - path: Assets-private/nets
+        type: folder
+        buildPhase: resources
+      - path: Assets-private/pieces
+        type: folder
+        buildPhase: resources
+      - path: Assets-private/GrunwaldArena
+        type: folder
+        buildPhase: resources
+      - path: Assets-private/portraits
+        type: folder
+        buildPhase: resources
+      - path: Assets-private/scene
+        type: folder
+        buildPhase: resources
+      - path: Assets-private/scene/themes
+        type: folder
+        # Already bundled recursively as scene/themes by the scene folder above.
+        # Keep this optional reference out of CpResource to support absent themes without duplicate assets.
+        buildPhase: none
+        optional: true
+      - path: Assets-private/sound
+        type: folder
+        # Optional folder references still emit CpResource when absent; copy conditionally below.
+        buildPhase: none
+        optional: true
+    postBuildScripts:
+      - name: Copy optional sound resources
+        basedOnDependencyAnalysis: false
+        inputFiles:
+          - $(SRCROOT)/Assets-private
+        outputFiles:
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/sound
+        script: |
+          sound_destination="${TARGET_BUILD_DIR:?}/${UNLOCALIZED_RESOURCES_FOLDER_PATH:?}/sound"
+          /bin/rm -rf "$sound_destination"
+          /bin/mkdir -p "$sound_destination"
+          if [ -d "${SRCROOT}/Assets-private/sound" ]; then
+            /usr/bin/ditto "${SRCROOT}/Assets-private/sound" "$sound_destination"
+          fi
+    dependencies:
+      - package: ChronicleKit
+      - package: ChessCore
+      - package: StockfishKit
+      - package: GameFlow
+    settings:
+      base:
+        CODE_SIGN_ENTITLEMENTS: Kronika/Config/GameCenter.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: studio.gotdeveloper.szachykrolow
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Szachy Królów
+        CFBundleDevelopmentRegion: pl
+        CADisableMinimumFrameDurationOnPhone: YES
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+schemes:
+  SzachyKrolow:
+    build:
+      targets:
+        SzachyKrolow: all
+    run:
+      config: Debug
+    archive:
+      config: Release

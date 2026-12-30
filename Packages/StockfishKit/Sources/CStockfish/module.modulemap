@@ -1,0 +1,4 @@
+module CStockfish {
+    header "bridge.h"
+    export *
+}

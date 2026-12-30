@@ -1,0 +1,11 @@
+Assets-private/
+*.xcodeproj
+.build/
+.swiftpm/
+DerivedData/
+.DS_Store
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision

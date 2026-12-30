@@ -1,0 +1,27 @@
+Szachy Królów Polski
+
+Kod gry jest udostępniony na licencji GNU General Public License w wersji 3
+(GPLv3). Pełny tekst licencji znajduje się w pliku LICENSE.
+
+Stockfish 19
+
+Gra korzysta ze Stockfish 19 na licencji GPLv3.
+Autorzy: lista w Packages/StockfishKit/AUTHORS.
+Licencja silnika: Packages/StockfishKit/Copying.txt.
+Źródło: oficjalne wydanie Stockfish, tag sf_19:
+https://github.com/official-stockfish/Stockfish/tree/sf_19
+Strona projektu: https://stockfishchess.org/
+
+Źródła silnika w Packages/StockfishKit/Sources/CStockfish/stockfish/
+skopiowano bez zmian. Definicje kompilatora, dobór kompilowanych plików
+i integrację z mostkiem UCI opisano w Packages/StockfishKit/VENDOR.md.
+
+Modele i pozostałe assety
+
+Modele 3D figur wygenerowano z pomocą AI: Tripo i Meshy przez fal.ai
+(licencja komercyjna).
+Dźwięki: ElevenLabs przez fal.ai (licencja komercyjna).
+Nowe efekty dźwiękowe (Assets-private/sound/SzachyFX): synteza własna G.O.T Developer Studio.
+Tekstury i niebo: Poly Haven (CC0), https://polyhaven.com/.
+Modele, dźwięki i tekstury mają osobne licencje względem kodu GPLv3.
+Są dostarczane osobno w Assets-private/, poza repozytorium kodu.

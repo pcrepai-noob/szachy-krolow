@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node Packages/ChessCore/run-tests.mjs && node Packages/StockfishKit/run-tests.mjs && node Packages/GameFlow/run-tests.mjs"
+  }
+}
