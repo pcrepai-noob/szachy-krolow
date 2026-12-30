@@ -67,8 +67,10 @@ final class BattlefieldModels {
         guard !unavailable.contains(name) else { return nil }
         let arena = Self.usesArenaClips(name) ||
             (activePrefix == "GrunwaldArena" && (name.hasPrefix("king_") || name.hasPrefix("pavise_")))
-        var file = Bundle.main.url(forResource: name, withExtension: "usdz",
-                                   subdirectory: arena ? "GrunwaldArena" : "pieces")
+        // Release unpacks figures next to one copy of their shared textures.
+        let folder = arena ? "GrunwaldArena" : "pieces"
+        var file = Bundle.main.url(forResource: name, withExtension: "usdz", subdirectory: folder)
+            ?? Bundle.main.url(forResource: name, withExtension: "usdc", subdirectory: folder)
         if activePrefix == "GrunwaldD", !name.hasPrefix("soldier_far_"),
            let oversized = Bundle.main.url(forResource: name, withExtension: "usdz", subdirectory: "GrunwaldD") {
             file = oversized

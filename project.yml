@@ -68,6 +68,23 @@ targets:
           if [ -d "${SRCROOT}/Assets-private/sound" ]; then
             /usr/bin/ditto "${SRCROOT}/Assets-private/sound" "$sound_destination"
           fi
+      - name: Drop models the arena never loads (Release)
+        basedOnDependencyAnalysis: false
+        script: |
+          # Debug keeps everything for the A-D trial looks. The originals stay in Assets-private.
+          [ "$CONFIGURATION" = Release ] || exit 0
+          cd "${TARGET_BUILD_DIR:?}/${UNLOCALIZED_RESOURCES_FOLDER_PATH:?}"
+          # Queens, the Grunwald kings, rooks and knights come from GrunwaldArena; clips.json stay.
+          /bin/rm -f pieces/*queen_*.usdz pieces/*soldier_far_* pieces/king_*.usdz pieces/pavise_*.usdz \
+            pieces/knight_*.usdz GrunwaldArena/queen_*.usdz
+          /bin/rm -rf scene/themes/grunwald-swit scene/themes/grunwald-burza
+          # Grunwald uses this theme for light and sky, and its board from grunwald-arena.
+          theme=scene/themes/grunwald-choragwie
+          if [ -f "$theme/scenery.usdz" ]; then
+            /usr/bin/plutil -remove scenery "$theme/theme.json"
+            /bin/rm -f "$theme/scenery.usdz"
+          fi
+          /usr/bin/python3 "${SRCROOT}/tools/release/wspolne_tekstury.py" pieces GrunwaldArena
     dependencies:
       - package: ChronicleKit
       - package: ChessCore
@@ -87,6 +104,9 @@ targets:
       properties:
         CFBundleDisplayName: Szachy Królów
         CFBundleDevelopmentRegion: pl
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
         CADisableMinimumFrameDurationOnPhone: YES
         UILaunchScreen: {}
         UISupportedInterfaceOrientations:

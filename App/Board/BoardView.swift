@@ -274,8 +274,9 @@ struct BoardView: View {
         .task(id: waitingForFrame && scenePhase == .active && !tactical) {
             // A device may never deliver a usable GPU readback. Count only
             // foreground time after loading, then use the existing 2D board.
+            // The first launch after installing also compiles every shader here.
             guard waitingForFrame, scenePhase == .active, !tactical else { return }
-            do { try await Task.sleep(for: .seconds(12)) } catch { return }
+            do { try await Task.sleep(for: .seconds(45)) } catch { return }
             guard waitingForFrame, !isGone, !isReady, !Task.isCancelled else { return }
             waitingForFrame = false
             vm.onMoveApplied = nil
